@@ -1,0 +1,12 @@
+# Ignorar la carpeta del entorno virtual
+.venv/
+
+# Ignorar archivos de caché de Python
+__pycache__/
+
+# Ignorar artefactos de modelos (se subirán luego)
+# /artifacts/
+```
+#Ignorar data
+data/
+data_limpia/
